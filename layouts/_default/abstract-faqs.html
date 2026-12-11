@@ -71,7 +71,7 @@
             <h2 class="mb-3 text-2xl font-bold text-[#1c75bc] dark:text-darkmode-primary">Topics</h2>
             <p>
               {{ . | markdownify }}
-              <a href="https://btconference.org/conferences/{{ now.Format `2006` }}" class="text-[#1c75bc] underline dark:text-darkmode-primary">{{ $.Params.topics_link_text | default "View Sub-Themes" }}</a>
+              <a href="https://btconference.org/conferences/{{ site.Params.current_year }}" class="text-[#1c75bc] underline dark:text-darkmode-primary">{{ $.Params.topics_link_text | default "View Sub-Themes" }}</a>
             </p>
           {{ end }}
         </div>
