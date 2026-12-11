@@ -1,0 +1,26 @@
+{{/*
+  Project override of github.com/gethugothemes/hugo-modules/images' "logo" partial.
+  Renders the compact stacked mark below the `lg` breakpoint (where the navbar is
+  narrow, next to the menu toggle) and the wide horizontal lockup at `lg` and up
+  (where the navbar has room to spare). Each variant still swaps for light/dark
+  mode via the theme's existing .img-light / .img-dark classes.
+*/}}
+
+<span class="lg:hidden">
+  {{ partial "components/logo-variant" (dict
+    "path" site.Params.logo
+    "darkPath" site.Params.logo_darkmode
+    "width" (site.Params.logo_width | replaceRE "px|x" "")
+    "height" (site.Params.logo_height | replaceRE "px|x" "")
+    "alt" site.Params.logo_text
+  ) }}
+</span>
+<span class="hidden lg:inline-block">
+  {{ partial "components/logo-variant" (dict
+    "path" site.Params.logo_wide
+    "darkPath" site.Params.logo_wide_darkmode
+    "width" (site.Params.logo_width_wide | replaceRE "px|x" "")
+    "height" (site.Params.logo_height_wide | replaceRE "px|x" "")
+    "alt" site.Params.logo_text
+  ) }}
+</span>

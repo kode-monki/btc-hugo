@@ -7,8 +7,14 @@ logo = "images/logo-bold.png"
 logo_darkmode = "images/logo-darkmode.png"
 # use `px` or `x` with logo_width, example: "100px".
 # Note: logo_width is not work with .svg file
-logo_width = "388px"
+logo_width = "139px"
 logo_height = "50px"
+# wide-screen (lg breakpoint and up) horizontal logo variant, used by the project's
+# layouts/_partials/logo.html override
+logo_wide = "images/logo-horizontal.png"
+logo_wide_darkmode = "images/logo-horizontal-darkmode.png"
+logo_width_wide = "417px"
+logo_height_wide = "50px"
 # if logo_webp set false, will not generate WEBP version of logo | default is true
 logo_webp = true
 # logo text will only show when logo is missing.

@@ -1,0 +1,30 @@
+{{/*
+  Renders one light/dark logo pair as 2x-resized webp (with PNG fallback via
+  onerror), matching the sizing/fallback approach of the upstream hugo-modules
+  "logo" partial. Expects: path, darkPath, width, height, alt.
+*/}}
+
+{{ $src := resources.Get .path }}
+{{ $darkSrc := resources.Get .darkPath }}
+{{ if and $src $darkSrc }}
+  {{ $width2x := printf "%dx" (mul (int .width) 2) }}
+  {{ $options := printf "%s webp" $width2x }}
+  <img
+    fetchpriority="high"
+    decoding="async"
+    class="img img-light"
+    width="{{ .width }}"
+    height="{{ .height }}"
+    src="{{ ($src.Resize $options).RelPermalink }}"
+    alt="{{ .alt }}"
+    onerror="this.onerror=null;this.src='{{ ($src.Resize $width2x).RelPermalink }}';" />
+  <img
+    fetchpriority="high"
+    decoding="async"
+    class="img img-dark"
+    width="{{ .width }}"
+    height="{{ .height }}"
+    src="{{ ($darkSrc.Resize $options).RelPermalink }}"
+    alt="{{ .alt }}"
+    onerror="this.onerror=null;this.src='{{ ($darkSrc.Resize $width2x).RelPermalink }}';" />
+{{ end }}

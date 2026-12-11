@@ -31,6 +31,16 @@ url = "/contact"
   url = "/proceedings"
   weight = 2
 
+[[main]]
+  name = "Get Involved"
+  url = "/get-involved"
+  weight = 4
+
+[[main]]
+  parent = "Get Involved"
+  name = "Abstract FAQs"
+  url = "/get-involved/abstract-faqs"
+
 # Uncomment to show schedule in main nav:
 # [[main]]
 #   name = "Schedule"

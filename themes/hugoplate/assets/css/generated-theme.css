@@ -6,18 +6,18 @@
 
 @theme {
   /* === Colors === */
-  --color-primary: #262e6b;
+  --color-primary: #262863;
   --color-body: #fff;
-  --color-border: #262e6b;
+  --color-border: #262863;
   --color-light: #fff;
-  --color-dark: #262e6b;
+  --color-dark: #262863;
   --color-text: #444444;
-  --color-text-dark: #262e6b;
-  --color-text-light: #99eaed;
+  --color-text-dark: #262863;
+  --color-text-light: #B0E8D8;
 
   /* === Darkmode Colors === */
   --color-darkmode-primary: #fff;
-  --color-darkmode-body: #262e6b;
+  --color-darkmode-body: #262863;
   --color-darkmode-border: #3E3E3E;
   --color-darkmode-light: #222222;
   --color-darkmode-dark: #fff;

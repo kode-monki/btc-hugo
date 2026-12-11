@@ -2,22 +2,22 @@
   "colors": {
     "default": {
       "theme_color": {
-        "primary": "#262e6b",
+        "primary": "#262863",
         "body": "#fff",
-        "border": "#262e6b",
+        "border": "#262863",
         "light": "#fff",
-        "dark": "#262e6b"
+        "dark": "#262863"
       },
       "text_color": {
         "text": "#444444",
-        "text_dark": "#262e6b",
-        "text_light": "#99eaed"
+        "text_dark": "#262863",
+        "text_light": "#B0E8D8"
       }
     },
     "darkmode": {
       "theme_color": {
         "primary": "#fff",
-        "body": "#262e6b",
+        "body": "#262863",
         "border": "#3E3E3E",
         "light": "#222222",
         "dark": "#fff"
