@@ -8,7 +8,7 @@
       </div>
 
       {{ range $i, $e := .Params.sections }}
-      <div class="flex flex-wrap items-center py-12">
+      <div id="{{ .title | anchorize }}" class="flex flex-wrap items-center py-12 scroll-mt-24">
         <div class="w-full md:w-1/4 p-4">
           {{ if .image }}
           {{ partial "image" (dict "Src" .image "Context" $ "Alt" .title "Class" "rounded-lg shadow-lg max-h-[250px] w-auto object-contain") }}
