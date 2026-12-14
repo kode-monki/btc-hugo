@@ -4,6 +4,7 @@ title: "Frequently Asked Questions"
 meta_title: ""
 # meta description
 description: "This is meta description"
+layout: "faqs"
 # save as draft
 draft: false
 ---
