@@ -13,7 +13,7 @@
       <div class="flex flex-col gap-8 lg:flex-row lg:items-start">
 
         <!-- Sidebar -->
-        <div class="rounded-md bg-light p-8 dark:bg-darkmode-light lg:w-1/3 lg:shrink-0">
+        <div class="rounded-md bg-light p-8 pt-0 dark:bg-darkmode-light lg:w-1/3 lg:shrink-0">
           {{ with .Params.submit_button_label }}
             <a
               href="{{ $.Params.submit_button_url | default `#` }}"
