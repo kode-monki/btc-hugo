@@ -25,7 +25,7 @@ review_criteria:
   - "contribution to the knowledge and practice of Bible Translation (abstracts will be prioritised that clearly state how their work advances knowledge and why it is important);"
   - "sensitivity to topics that may be controversial."
 
-topics_intro: "The theme of the conference is Ethics in Bible Translation. We invite papers expanding on this theme. There are also sub-themes or tracks that are of interest to the translation community. We welcome papers in all of the following areas as they relate to Bible Translation:"
+topics_intro: "The theme of the conference is Bible Translation and Humanity: The Image of God in Context. We invite papers expanding on this theme. There are also sub-themes or tracks that are of interest to the translation community. We welcome papers in all of the following areas as they relate to Bible Translation:"
 topics_link_text: "View Sub-Themes"
 
 submit_button_label: "Submit Abstract"
@@ -37,13 +37,13 @@ We recognize that Artificial Intelligence can help us to write better abstracts 
 {{< /accordion >}}
 
 {{< accordion "How can I protect sensitive information?" >}}
-Your abstract will be on our public website viewable to the general public. Change names and locations for people or places that should be kept confidential.
+If accepted, your abstract will be on our public website viewable to the general public. Change names and locations for people or places that should be kept confidential.
 
 The Conference Proceedings (electronic copies of the full papers and videos presented at the conference) will also be on our website and viewable to the general public, so if there is sensitive content, make sure to clearly request (on the abstract submission form) that your paper be excluded from these Proceedings.
 {{< /accordion >}}
 
 {{< accordion "Where will my abstract be posted?" >}}
-Your abstract will appear in the Conference program and on the BT Conference website.
+If accepted, your abstract will appear in the Conference program and on the BT Conference website.
 {{< /accordion >}}
 
 {{< accordion "Can I submit an abstract and attend online?" >}}
@@ -55,9 +55,9 @@ At the moment we haven't made a firm decision about whether we would schedule a 
 {{< /accordion >}}
 
 {{< accordion "What language can I used for my abstract and presentation?" >}}
-You may create and develop your ideas in whatever language is preferable for you, but you need to provide a translation of your abstract into English in order for the abstract committee to be able to evaluate it.
+You may create and develop your ideas in whatever language is preferable for you, but you need to provide a translation of your abstract into English, French, Portuguese or a sign language of your choice in order for the abstract committee to be able to evaluate it.
 
-Your presentation will also need to be accessible in English, so if you wish to present in a spoken or signed language other than English, please contact us by email to talk about options for translation or interpretation. In most cases you will need to provide your own translation or interpreter.
+Your presentation will also need to be accessible in English, French, Portuguese, ASL or International Sign, so if you wish to present in a different spoken or signed language, please contact us by email to talk about options for translation or interpretation. 
 {{< /accordion >}}
 
 {{< accordion "How should I discuss issues that people might find controversial?" >}}
