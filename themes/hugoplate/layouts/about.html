@@ -11,11 +11,7 @@
       <div class="flex flex-wrap items-center py-12 {{ if modBool $i 2 }}flex-row-reverse{{ end }}">
         <div class="w-full md:w-1/2 p-4">
           {{ if .image }}
-          <img 
-            src="{{ .image | relURL }}" 
-            class="rounded-lg shadow-lg max-h-[250px] w-auto object-contain"
-            alt="{{ .title }}"
-          >
+          {{ partial "image" (dict "Src" .image "Context" $ "Alt" .title "Class" "rounded-lg shadow-lg max-h-[250px] w-auto object-contain") }}
           {{ end }}
         </div>
         
