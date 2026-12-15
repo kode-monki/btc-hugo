@@ -19,7 +19,7 @@
           <h2 class="h3 mb-4">{{ .title }}</h2>
           <p class="mb-6">{{ .content | markdownify }}</p>
           {{ if .button.enable }}
-          <a href="{{ .button.link | relURL }}" class="btn btn-primary">
+          <a href="{{ .button.link | relURL }}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
             {{ .button.label }}
           </a>
           {{ end }}
