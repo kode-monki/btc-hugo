@@ -29,5 +29,8 @@
     "prettier-plugin-tailwindcss": "^0.7.2",
     "tailwind-bootstrap-grid": "^6.0.0",
     "tailwindcss": "^4.1.18"
+  },
+  "overrides": {
+    "postcss-selector-parser": "6.1.6"
   }
 }

@@ -40,9 +40,9 @@ sections:
       link: "https://en.wikipedia.org/wiki/Lamin_Sanneh"    
   - title: "Katy Barnwell Lecture Series"
     content: |
-      The Barnwell series reflects its namesake with its intentional practice of Bible translation at the grassroots level. Innovative training that is committed to local capacity building that results in scalable solutions is more than a mindset but a practical outcome.
+      The Katy Barnwell Lecture Series creates space in the conference program to focus on Bible translation at the grassroots level. Following Barnwell's example, it explores innovative training that builds local capacity. It celebrates a spirit of courage and trust that balances an openness to new ways of working to meet community needs with faithfulness to proven translation methods. Above all, it reflects a strong commitment to collaboration and excellence as new strategies and approaches are explored.
       <br><br>
-      A spirit of courage and trust is reflected in the systemic approaches embodied by facilitators who work closely with translators, consultants, and other quality assurance personnel. An openness to new ways of working that meet the needs of communities is at the forefront while holding closely to faithful and proven methods of translation. An indomitable commitment to collaboration and excellence is exemplified as new frontiers of translation strategies and approaches are explored.
+      <strong>Katharine "Katy" Barnwell</strong> was a British linguist and Bible translation pioneer who trained mother-tongue translators in Nigeria, developed the cluster workshop approach, and wrote the widely used textbook <em>Bible Translation: An Introductory Course in Translation Principles</em>.
     image: "/images/Barnwell.jpg"
     bg_color: "#f9f9f9" # Light gray background for contrast
     button:
