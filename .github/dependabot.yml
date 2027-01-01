@@ -1,0 +1,23 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    # Wait a few days after a release before proposing it. Security fixes skip the wait.
+    cooldown:
+      default-days: 3
+  - package-ecosystem: gomod
+    directory: /
+    schedule:
+      interval: weekly
+    # Wait a few days after a release before proposing it. Security fixes skip the wait.
+    cooldown:
+      default-days: 3
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    # Wait a few days after a release before proposing it. Security fixes skip the wait.
+    cooldown:
+      default-days: 3
